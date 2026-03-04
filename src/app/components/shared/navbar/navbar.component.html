@@ -1,0 +1,18 @@
+<nav>
+  <!-- <a
+    [routerLink]="['/hero']"
+    [routerLinkActive]="'active'"
+    [routerLinkActiveOptions]="{ exact: true }"
+    >Go to Hero Page</a
+  >
+  <a [routerLink]="['/counter']" [routerLinkActive]="'active'"
+    >Go to Counter Page</a
+  > -->
+  @for (route of routes; track route.path) {
+    <a
+      [routerLink]="[route.path]"
+      [routerLinkActive]="'active'"
+      >Go to {{ route.path }}</a
+    >
+  }
+</nav>

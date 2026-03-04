@@ -1,0 +1,27 @@
+button {
+  font-size: 14px;
+  padding: 8px 16px;
+  margin: 0.5rem;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  background-color: #333;
+  padding: 10px;
+  color: white;
+  a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  a.active {
+    font-weight: bold;
+    text-decoration: underline;
+  }
+}
+
